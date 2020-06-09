@@ -3,3 +3,4 @@
 
 ## How to
 - [Add new translation in Explorer](https://github.com/nemfoundation/symbol-explorer/wiki/Add-translation)
+- [Add node list](https://github.com/nemfoundation/symbol-explorer/wiki/Update-node-list)
